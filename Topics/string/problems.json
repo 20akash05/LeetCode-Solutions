@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-27T17:58:23.657Z",
+  "updatedAt": "2026-11-27T17:58:35.558Z",
   "problems": [
     {
       "frontendId": "12",
@@ -144,6 +144,26 @@
           "path": "0151-reverse-words-in-a-string/0151-reverse-words-in-a-string.py",
           "sha": "bba05aa5a00f1093106354c93837111583b339cd",
           "lastSyncedAt": "2026-11-27T17:57:07.288Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "205",
+      "title": "Isomorphic Strings",
+      "slug": "isomorphic-strings",
+      "problemName": "0205-isomorphic-strings",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/isomorphic-strings/",
+      "folderPath": "0205-isomorphic-strings/",
+      "readmePath": "0205-isomorphic-strings/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0205-isomorphic-strings.py",
+          "path": "0205-isomorphic-strings/0205-isomorphic-strings.py",
+          "sha": "65fa4a3fe1d65a0780877cca23f4b5e370052a19",
+          "lastSyncedAt": "2026-11-27T17:58:35.558Z"
         }
       ]
     },

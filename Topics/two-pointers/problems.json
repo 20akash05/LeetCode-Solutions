@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-11-27T17:57:46.942Z",
+  "updatedAt": "2026-11-27T17:58:09.049Z",
   "problems": [
     {
       "frontendId": "11",
@@ -24,6 +24,26 @@
           "path": "0011-container-with-most-water/0011-container-with-most-water.cpp",
           "sha": "db040ae983d441e9325d7672c9f54f1a7cffbd2f",
           "lastSyncedAt": "2026-11-27T17:54:52.811Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "15",
+      "title": "3Sum",
+      "slug": "3sum",
+      "problemName": "0015-3sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/3sum/",
+      "folderPath": "0015-3sum/",
+      "readmePath": "0015-3sum/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0015-3sum.py",
+          "path": "0015-3sum/0015-3sum.py",
+          "sha": "b52eef3b5c45361928429b66c38519ae6a8f51c1",
+          "lastSyncedAt": "2026-11-27T17:58:09.049Z"
         }
       ]
     },

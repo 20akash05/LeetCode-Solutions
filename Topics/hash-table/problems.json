@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-11-27T17:59:22.687Z",
+  "updatedAt": "2026-11-27T17:59:34.589Z",
   "problems": [
     {
       "frontendId": "12",
@@ -164,6 +164,26 @@
           "path": "0208-implement-trie-prefix-tree/0208-implement-trie-prefix-tree.cpp",
           "sha": "b36a594a4d2dbbf9bf1f5ce177baace18a3e7fe1",
           "lastSyncedAt": "2026-11-27T17:54:23.961Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "242",
+      "title": "Valid Anagram",
+      "slug": "valid-anagram",
+      "problemName": "0242-valid-anagram",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-anagram/",
+      "folderPath": "0242-valid-anagram/",
+      "readmePath": "0242-valid-anagram/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0242-valid-anagram.py",
+          "path": "0242-valid-anagram/0242-valid-anagram.py",
+          "sha": "7be5dabdb2e19de798a2ab103b4b44aff7953a47",
+          "lastSyncedAt": "2026-11-27T17:59:34.589Z"
         }
       ]
     },

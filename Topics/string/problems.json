@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-27T17:59:22.687Z",
+  "updatedAt": "2026-11-27T17:59:34.589Z",
   "problems": [
     {
       "frontendId": "12",
@@ -244,6 +244,26 @@
           "path": "0211-design-add-and-search-words-data-structure/0211-design-add-and-search-words-data-structure.cpp",
           "sha": "f9a2c28dd5e9682bed91191ff427ae7dee167779",
           "lastSyncedAt": "2026-11-27T17:54:07.690Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "242",
+      "title": "Valid Anagram",
+      "slug": "valid-anagram",
+      "problemName": "0242-valid-anagram",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-anagram/",
+      "folderPath": "0242-valid-anagram/",
+      "readmePath": "0242-valid-anagram/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0242-valid-anagram.py",
+          "path": "0242-valid-anagram/0242-valid-anagram.py",
+          "sha": "7be5dabdb2e19de798a2ab103b4b44aff7953a47",
+          "lastSyncedAt": "2026-11-27T17:59:34.589Z"
         }
       ]
     },

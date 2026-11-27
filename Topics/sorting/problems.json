@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-11-27T17:58:09.049Z",
+  "updatedAt": "2026-11-27T17:58:23.657Z",
   "problems": [
     {
       "frontendId": "15",
@@ -44,6 +44,26 @@
           "path": "0016-3sum-closest/0016-3sum-closest.py",
           "sha": "7748c8f82a38e07e05b5ab3c54eeba11326818bb",
           "lastSyncedAt": "2026-11-27T17:57:46.942Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "49",
+      "title": "Group Anagrams",
+      "slug": "group-anagrams",
+      "problemName": "0049-group-anagrams",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/group-anagrams/",
+      "folderPath": "0049-group-anagrams/",
+      "readmePath": "0049-group-anagrams/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0049-group-anagrams.py",
+          "path": "0049-group-anagrams/0049-group-anagrams.py",
+          "sha": "2f58011a55cbeb7e858ba374b60464bcdd9cacdb",
+          "lastSyncedAt": "2026-11-27T17:58:23.657Z"
         }
       ]
     }

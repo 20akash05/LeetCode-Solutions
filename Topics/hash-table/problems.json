@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-11-27T17:54:23.961Z",
+  "updatedAt": "2026-11-27T17:55:25.439Z",
   "problems": [
     {
       "frontendId": "133",
@@ -24,6 +24,26 @@
           "path": "0133-clone-graph/0133-clone-graph.cpp",
           "sha": "4deef56a67f8562664d39bfe34133f5b95749a12",
           "lastSyncedAt": "2026-11-27T17:53:50.529Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "141",
+      "title": "Linked List Cycle",
+      "slug": "linked-list-cycle",
+      "problemName": "0141-linked-list-cycle",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/linked-list-cycle/",
+      "folderPath": "0141-linked-list-cycle/",
+      "readmePath": "0141-linked-list-cycle/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0141-linked-list-cycle.cpp",
+          "path": "0141-linked-list-cycle/0141-linked-list-cycle.cpp",
+          "sha": "abd3a7fd6c9396469505e8a971e63783d9bc41a8",
+          "lastSyncedAt": "2026-11-27T17:55:25.439Z"
         }
       ]
     },

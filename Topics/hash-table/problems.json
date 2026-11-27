@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-11-27T17:55:25.439Z",
+  "updatedAt": "2026-11-27T17:56:46.021Z",
   "problems": [
     {
       "frontendId": "133",
@@ -24,6 +24,26 @@
           "path": "0133-clone-graph/0133-clone-graph.cpp",
           "sha": "4deef56a67f8562664d39bfe34133f5b95749a12",
           "lastSyncedAt": "2026-11-27T17:53:50.529Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "139",
+      "title": "Word Break",
+      "slug": "word-break",
+      "problemName": "0139-word-break",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/word-break/",
+      "folderPath": "0139-word-break/",
+      "readmePath": "0139-word-break/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0139-word-break.py",
+          "path": "0139-word-break/0139-word-break.py",
+          "sha": "2b3c23db15bb1c428252d7caf427097a2f70a955",
+          "lastSyncedAt": "2026-11-27T17:56:46.021Z"
         }
       ]
     },

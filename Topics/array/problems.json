@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-27T17:58:41.373Z",
+  "updatedAt": "2026-11-27T17:59:02.752Z",
   "problems": [
     {
       "frontendId": "11",
@@ -304,6 +304,26 @@
           "path": "0739-daily-temperatures/0739-daily-temperatures.cpp",
           "sha": "65a22f7b9f87729da5780c1b2eb4893f544506d6",
           "lastSyncedAt": "2026-11-27T17:55:37.718Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1464",
+      "title": "Maximum Product of Two Elements in an Array",
+      "slug": "maximum-product-of-two-elements-in-an-array",
+      "problemName": "1464-maximum-product-of-two-elements-in-an-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array/",
+      "folderPath": "1464-maximum-product-of-two-elements-in-an-array/",
+      "readmePath": "1464-maximum-product-of-two-elements-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1464-maximum-product-of-two-elements-in-an-array.py",
+          "path": "1464-maximum-product-of-two-elements-in-an-array/1464-maximum-product-of-two-elements-in-an-array.py",
+          "sha": "d6038ebe6c718aaa1d7eefc71a32ff8f8867b127",
+          "lastSyncedAt": "2026-11-27T17:59:02.752Z"
         }
       ]
     }

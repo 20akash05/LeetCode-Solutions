@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-11-27T17:59:34.589Z",
+  "updatedAt": "2026-11-27T18:00:36.703Z",
   "problems": [
     {
       "frontendId": "12",
@@ -164,6 +164,26 @@
           "path": "0208-implement-trie-prefix-tree/0208-implement-trie-prefix-tree.cpp",
           "sha": "b36a594a4d2dbbf9bf1f5ce177baace18a3e7fe1",
           "lastSyncedAt": "2026-11-27T17:54:23.961Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "217",
+      "title": "Contains Duplicate",
+      "slug": "contains-duplicate",
+      "problemName": "0217-contains-duplicate",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/contains-duplicate/",
+      "folderPath": "0217-contains-duplicate/",
+      "readmePath": "0217-contains-duplicate/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0217-contains-duplicate.py",
+          "path": "0217-contains-duplicate/0217-contains-duplicate.py",
+          "sha": "cb4886ea0083f1d940bd7082d6d5f48ea3245f91",
+          "lastSyncedAt": "2026-11-27T18:00:36.703Z"
         }
       ]
     },

@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "hash-table",
+    "name": "Hash Table",
+    "tagId": "6"
+  },
+  "updatedAt": "2026-11-27T17:53:50.529Z",
+  "problems": [
+    {
+      "frontendId": "133",
+      "title": "Clone Graph",
+      "slug": "clone-graph",
+      "problemName": "0133-clone-graph",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/clone-graph/",
+      "folderPath": "0133-clone-graph/",
+      "readmePath": "0133-clone-graph/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0133-clone-graph.cpp",
+          "path": "0133-clone-graph/0133-clone-graph.cpp",
+          "sha": "4deef56a67f8562664d39bfe34133f5b95749a12",
+          "lastSyncedAt": "2026-11-27T17:53:50.529Z"
+        }
+      ]
+    }
+  ]
+}

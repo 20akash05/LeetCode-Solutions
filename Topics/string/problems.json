@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-27T17:59:34.589Z",
+  "updatedAt": "2026-11-27T17:59:43.576Z",
   "problems": [
     {
       "frontendId": "12",
@@ -144,6 +144,26 @@
           "path": "0079-word-search/0079-word-search.py",
           "sha": "1af7755df0edae60dbda53fdf9bbb9923cf85888",
           "lastSyncedAt": "2026-11-27T17:57:13.744Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "125",
+      "title": "Valid Palindrome",
+      "slug": "valid-palindrome",
+      "problemName": "0125-valid-palindrome",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-palindrome/",
+      "folderPath": "0125-valid-palindrome/",
+      "readmePath": "0125-valid-palindrome/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0125-valid-palindrome.py",
+          "path": "0125-valid-palindrome/0125-valid-palindrome.py",
+          "sha": "9ac89c609c54496cd92710ead71b2e1093df3f2e",
+          "lastSyncedAt": "2026-11-27T17:59:43.576Z"
         }
       ]
     },

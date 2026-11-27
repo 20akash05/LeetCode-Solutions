@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-11-27T17:57:29.640Z",
+  "updatedAt": "2026-11-27T17:57:39.163Z",
   "problems": [
     {
       "frontendId": "12",
@@ -24,6 +24,26 @@
           "path": "0012-integer-to-roman/0012-integer-to-roman.py",
           "sha": "31c847a4cd674beda78aefd2478c262277a011f1",
           "lastSyncedAt": "2026-11-27T17:57:29.640Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "13",
+      "title": "Roman to Integer",
+      "slug": "roman-to-integer",
+      "problemName": "0013-roman-to-integer",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/roman-to-integer/",
+      "folderPath": "0013-roman-to-integer/",
+      "readmePath": "0013-roman-to-integer/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0013-roman-to-integer.py",
+          "path": "0013-roman-to-integer/0013-roman-to-integer.py",
+          "sha": "52f2c010cd3f72cd84736092983faf26cedfb81b",
+          "lastSyncedAt": "2026-11-27T17:57:39.163Z"
         }
       ]
     },

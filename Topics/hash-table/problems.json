@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-11-27T17:58:23.657Z",
+  "updatedAt": "2026-11-27T17:58:35.558Z",
   "problems": [
     {
       "frontendId": "12",
@@ -124,6 +124,26 @@
           "path": "0141-linked-list-cycle/0141-linked-list-cycle.cpp",
           "sha": "abd3a7fd6c9396469505e8a971e63783d9bc41a8",
           "lastSyncedAt": "2026-11-27T17:55:25.439Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "205",
+      "title": "Isomorphic Strings",
+      "slug": "isomorphic-strings",
+      "problemName": "0205-isomorphic-strings",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/isomorphic-strings/",
+      "folderPath": "0205-isomorphic-strings/",
+      "readmePath": "0205-isomorphic-strings/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0205-isomorphic-strings.py",
+          "path": "0205-isomorphic-strings/0205-isomorphic-strings.py",
+          "sha": "65fa4a3fe1d65a0780877cca23f4b5e370052a19",
+          "lastSyncedAt": "2026-11-27T17:58:35.558Z"
         }
       ]
     },

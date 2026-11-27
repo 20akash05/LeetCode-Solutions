@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-11-27T17:58:35.558Z",
+  "updatedAt": "2026-11-27T17:59:12.478Z",
   "problems": [
     {
       "frontendId": "12",
@@ -164,6 +164,26 @@
           "path": "0208-implement-trie-prefix-tree/0208-implement-trie-prefix-tree.cpp",
           "sha": "b36a594a4d2dbbf9bf1f5ce177baace18a3e7fe1",
           "lastSyncedAt": "2026-11-27T17:54:23.961Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "383",
+      "title": "Ransom Note",
+      "slug": "ransom-note",
+      "problemName": "0383-ransom-note",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/ransom-note/",
+      "folderPath": "0383-ransom-note/",
+      "readmePath": "0383-ransom-note/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0383-ransom-note.py",
+          "path": "0383-ransom-note/0383-ransom-note.py",
+          "sha": "546829525fbe6a46b310ae791db1abae267eabc5",
+          "lastSyncedAt": "2026-11-27T17:59:12.478Z"
         }
       ]
     }

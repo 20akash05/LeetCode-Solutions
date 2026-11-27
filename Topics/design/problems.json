@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "design",
+    "name": "Design",
+    "tagId": "25"
+  },
+  "updatedAt": "2026-11-27T17:54:07.690Z",
+  "problems": [
+    {
+      "frontendId": "211",
+      "title": "Design Add and Search Words Data Structure",
+      "slug": "design-add-and-search-words-data-structure",
+      "problemName": "0211-design-add-and-search-words-data-structure",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/design-add-and-search-words-data-structure/",
+      "folderPath": "0211-design-add-and-search-words-data-structure/",
+      "readmePath": "0211-design-add-and-search-words-data-structure/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0211-design-add-and-search-words-data-structure.cpp",
+          "path": "0211-design-add-and-search-words-data-structure/0211-design-add-and-search-words-data-structure.cpp",
+          "sha": "f9a2c28dd5e9682bed91191ff427ae7dee167779",
+          "lastSyncedAt": "2026-11-27T17:54:07.690Z"
+        }
+      ]
+    }
+  ]
+}

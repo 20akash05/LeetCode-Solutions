@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-11-27T17:53:50.529Z",
+  "updatedAt": "2026-11-27T17:54:07.690Z",
   "problems": [
     {
       "frontendId": "133",
@@ -24,6 +24,26 @@
           "path": "0133-clone-graph/0133-clone-graph.cpp",
           "sha": "4deef56a67f8562664d39bfe34133f5b95749a12",
           "lastSyncedAt": "2026-11-27T17:53:50.529Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "211",
+      "title": "Design Add and Search Words Data Structure",
+      "slug": "design-add-and-search-words-data-structure",
+      "problemName": "0211-design-add-and-search-words-data-structure",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/design-add-and-search-words-data-structure/",
+      "folderPath": "0211-design-add-and-search-words-data-structure/",
+      "readmePath": "0211-design-add-and-search-words-data-structure/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0211-design-add-and-search-words-data-structure.cpp",
+          "path": "0211-design-add-and-search-words-data-structure/0211-design-add-and-search-words-data-structure.cpp",
+          "sha": "f9a2c28dd5e9682bed91191ff427ae7dee167779",
+          "lastSyncedAt": "2026-11-27T17:54:07.690Z"
         }
       ]
     }

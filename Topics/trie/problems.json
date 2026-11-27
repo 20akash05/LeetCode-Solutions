@@ -5,8 +5,28 @@
     "name": "Trie",
     "tagId": "27"
   },
-  "updatedAt": "2026-11-27T17:56:46.021Z",
+  "updatedAt": "2026-11-27T17:58:41.373Z",
   "problems": [
+    {
+      "frontendId": "14",
+      "title": "Longest Common Prefix",
+      "slug": "longest-common-prefix",
+      "problemName": "0014-longest-common-prefix",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-common-prefix/",
+      "folderPath": "0014-longest-common-prefix/",
+      "readmePath": "0014-longest-common-prefix/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0014-longest-common-prefix.py",
+          "path": "0014-longest-common-prefix/0014-longest-common-prefix.py",
+          "sha": "d096147a2d220ba8b89c984bbcd9f99c8bf7294d",
+          "lastSyncedAt": "2026-11-27T17:58:41.373Z"
+        }
+      ]
+    },
     {
       "frontendId": "139",
       "title": "Word Break",

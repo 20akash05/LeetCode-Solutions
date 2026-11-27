@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-11-27T17:54:45.997Z",
+  "updatedAt": "2026-11-27T17:55:13.908Z",
   "problems": [
     {
       "frontendId": "21",
@@ -24,6 +24,26 @@
           "path": "0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.cpp",
           "sha": "500d5928cc4ef38c2887b96cc630ab5f951d6f84",
           "lastSyncedAt": "2026-11-27T17:54:34.645Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "143",
+      "title": "Reorder List",
+      "slug": "reorder-list",
+      "problemName": "0143-reorder-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/reorder-list/",
+      "folderPath": "0143-reorder-list/",
+      "readmePath": "0143-reorder-list/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0143-reorder-list.cpp",
+          "path": "0143-reorder-list/0143-reorder-list.cpp",
+          "sha": "57e9d0e12facf880b1982a6792aeb19e256557ad",
+          "lastSyncedAt": "2026-11-27T17:55:13.908Z"
         }
       ]
     },

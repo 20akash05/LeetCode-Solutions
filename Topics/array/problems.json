@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-27T18:00:29.260Z",
+  "updatedAt": "2026-11-27T18:00:36.703Z",
   "problems": [
     {
       "frontendId": "4",
@@ -324,6 +324,26 @@
           "path": "0150-evaluate-reverse-polish-notation/0150-evaluate-reverse-polish-notation.cpp",
           "sha": "fcdadc297700c98d64da4c95eb7cf88f5ca3e894",
           "lastSyncedAt": "2026-11-27T17:55:48.409Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "217",
+      "title": "Contains Duplicate",
+      "slug": "contains-duplicate",
+      "problemName": "0217-contains-duplicate",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/contains-duplicate/",
+      "folderPath": "0217-contains-duplicate/",
+      "readmePath": "0217-contains-duplicate/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0217-contains-duplicate.py",
+          "path": "0217-contains-duplicate/0217-contains-duplicate.py",
+          "sha": "cb4886ea0083f1d940bd7082d6d5f48ea3245f91",
+          "lastSyncedAt": "2026-11-27T18:00:36.703Z"
         }
       ]
     },

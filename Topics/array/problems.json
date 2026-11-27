@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-27T18:00:07.559Z",
+  "updatedAt": "2026-11-27T18:00:19.398Z",
   "problems": [
     {
       "frontendId": "4",
@@ -204,6 +204,26 @@
           "path": "0079-word-search/0079-word-search.py",
           "sha": "1af7755df0edae60dbda53fdf9bbb9923cf85888",
           "lastSyncedAt": "2026-11-27T17:57:13.744Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "88",
+      "title": "Merge Sorted Array",
+      "slug": "merge-sorted-array",
+      "problemName": "0088-merge-sorted-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-sorted-array/",
+      "folderPath": "0088-merge-sorted-array/",
+      "readmePath": "0088-merge-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0088-merge-sorted-array.py",
+          "path": "0088-merge-sorted-array/0088-merge-sorted-array.py",
+          "sha": "6e40de19206df5495dfc43d0f9800e9122be8e73",
+          "lastSyncedAt": "2026-11-27T18:00:19.398Z"
         }
       ]
     },
